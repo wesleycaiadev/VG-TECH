@@ -1,0 +1,13 @@
+# Ignorar artefatos de IA e logs
+.agent/
+.agent
+.gemini/
+
+# OS
+.DS_Store
+
+# Logs e builds
+*.log
+node_modules/
+dist/
+.env
